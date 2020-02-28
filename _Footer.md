@@ -1,0 +1,1 @@
+The Package is developed by https://wovosoft.com . Maintained by Narayan Adhikary
