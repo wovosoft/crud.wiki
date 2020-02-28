@@ -1,1 +1,1 @@
-The Package is developed by https://wovosoft.com . Maintained by Narayan Adhikary
+The Package is developed by https://wovosoft.com . Maintained by Narayan Adhikary [mailto:narayanadhikary24@gmail.com]
